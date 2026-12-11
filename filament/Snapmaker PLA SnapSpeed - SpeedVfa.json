@@ -1,0 +1,17 @@
+{
+    "dont_slow_down_outer_wall": [
+        "1"
+    ],
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "filament_settings_id": [
+        "Snapmaker PLA SnapSpeed - SpeedVfa"
+    ],
+    "from": "User",
+    "inherits": "Snapmaker PLA SnapSpeed @U1",
+    "is_custom_defined": "0",
+    "name": "Snapmaker PLA SnapSpeed - SpeedVfa",
+    "version": "2.3.4.5"
+}

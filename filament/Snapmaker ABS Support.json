@@ -1,0 +1,17 @@
+{
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "filament_is_support": [
+        "1"
+    ],
+    "filament_settings_id": [
+        "Snapmaker ABS Support"
+    ],
+    "from": "User",
+    "inherits": "Snapmaker ABS @U1 0.4 nozzle",
+    "is_custom_defined": "0",
+    "name": "Snapmaker ABS Support",
+    "version": "2.3.4.5"
+}
